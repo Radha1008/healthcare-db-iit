@@ -1,6 +1,7 @@
 # Healthcare Database Security System
 
 **Course:** Database Security — Illinois Institute of Technology
+**Type:** Group Academic Project
 **Author:** Radha Prabhakaran (A20547613)
 
 ---
@@ -135,4 +136,4 @@ python Codes/Decryption_at_Rest.py
 
 ---
 
-*Completed as part of the M.A.S. Cyber Forensics & Security program at Illinois Institute of Technology.*
+*Completed as a group academic project as part of the M.A.S. Cyber Forensics & Security program at Illinois Institute of Technology.*
